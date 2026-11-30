@@ -39,11 +39,11 @@
       year: '', images: ['1.jpg'], links: []
     },
     {
-      id: 'taami', folder: 'taami', cats: ['stores'], colors: ['#0f766e', '#14b8a6'],
+      id: 'taami', folder: 'taami', cats: ['flutter', 'stores'], colors: ['#0f766e', '#14b8a6'],
       name: { ar: 'طعامي', en: 'Taami' }, nameLatin: 'Taami',
       short: { ar: 'يربط المتبرعين بفائض الطعام بالمستفيدين.', en: 'Connects food donors with those in need.' },
       long: { ar: 'يربط المتبرعين بفائض الطعام بالمستفيدين، مع خيارات إعادة التدوير والتوصيل.', en: 'Connects donors of surplus food with beneficiaries, with recycling and delivery options.' },
-      tags: ['iOS', 'App Store'], /* TODO: أضف التقنيات */
+      tags: ['Flutter', 'Dart', 'GetX', 'Google Maps', 'OTP', 'REST API', 'QR Codes'],
       year: '2023', images: ['1.png'],
       links: [{ type: 'appstore', url: 'https://apps.apple.com/app/id6463826470' }]
     },
