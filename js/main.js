@@ -54,7 +54,7 @@
       long: { ar: 'تطبيق عرض عقارات بفكرة مبتكرة؛ يدفع التطبيق للمالك الإيجار السنوي كاملاً، بينما يدفع المستأجر أقساطاً شهرية.', en: 'A real-estate listing app with an innovative idea: the app pays the owner the full annual rent upfront, while the tenant pays in monthly installments.' },
       tags: ['Flutter'],
       year: '', images: ['1.png'],
-      links: [{ type: 'appstore', url: 'https://apps.apple.com/app/id6466999206' }]
+      links: [{ type: 'appstore', url: 'https://apps.apple.com/sa/app/id6466999206' }]
     },
     {
       id: 'wakeel', folder: 'wakeel', cats: ['ios', 'services'], colors: ['#0f766e', '#14b8a6'],
@@ -86,7 +86,7 @@
       short: { ar: 'شبيه بـ Uber للنقل الثقيل، بتطبيقين للناقل والعميل.', en: 'An Uber-like app for heavy transport, with separate carrier and customer apps.' },
       long: { ar: 'تطبيق شبيه بـ Uber للنقل الثقيل؛ تطبيقان منفصلان للناقل والعميل، مع موقع حي وخرائط Google ومحادثة وتقييمات.', en: 'An Uber-like app for heavy transport: two separate apps for the carrier and the customer, with live location, Google Maps, chat and ratings.' },
       tags: ['Google Maps', 'Live Location', 'Chat', 'Ratings'], /* TODO: أضف التقنيات */
-      year: '', images: ['1.png'], links: [{ type: 'appstore', url: 'https://apps.apple.com/app/id6754511863' }]
+      year: '', images: ['1.png'], links: [{ type: 'appstore', url: 'https://apps.apple.com/sa/app/id6754511863' }]
     },
     {
       id: 'molance', folder: 'molance', cats: ['ios', 'flutter', 'services'], colors: ['#10b981', '#4f46e5'], wip: true,
