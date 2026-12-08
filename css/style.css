@@ -22,7 +22,7 @@ ul,ol{list-style:none}
 .header.scrolled{background:rgba(11,13,23,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
 .header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.15rem;letter-spacing:.2px}
-.logo-mark{width:40px;height:40px;border-radius:10px;object-fit:cover;box-shadow:0 0 14px rgba(255,60,40,.45)}
+.logo-mark{width:44px;height:44px;object-fit:contain;filter:drop-shadow(0 0 6px rgba(255,60,40,.35))}
 .nav{display:flex;gap:28px;color:var(--muted);font-weight:500}
 .nav a{transition:color .2s}.nav a:hover{color:var(--text)}
 .header-actions{display:flex;align-items:center;gap:10px}
