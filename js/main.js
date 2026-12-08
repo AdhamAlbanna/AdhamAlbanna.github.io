@@ -178,7 +178,7 @@
       hero_name: 'Eng. Adham Albanna |', hero_role: 'Mobile App Developer',
       hero_sub: 'I turn your idea into a professional iOS and Android app, with 7+ years of engineering experience, delivered faster thanks to AI-assisted development.',
       hero_cta1: 'View my work', hero_cta2: 'Request your app',
-      stat1: 'years of experience', stat2: 'apps delivered', stat3: 'native or single codebase',
+      stat1: 'years of experience', stat2: 'apps delivered', stat3: 'native or hybrid',
       about_title: 'A mobile engineer from Gaza building apps for the whole world',
       about_p1: 'Adham Yasser Albanna, Senior Mobile Application Engineer specialized in iOS (Swift/UIKit) and Flutter (Dart), with more than 7 years of experience, based in Gaza, Palestine.',
       about_p2: 'Since January 2025 I have been working as Financial & Operations Manager at Shark Kitchen, while continuing to develop apps.',
