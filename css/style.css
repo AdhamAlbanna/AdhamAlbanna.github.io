@@ -36,7 +36,7 @@ ul,ol{list-style:none}
 /* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 26px;border-radius:999px;font-weight:600;transition:transform .2s,box-shadow .2s,background .2s;border:1px solid transparent}
 .btn:hover{transform:translateY(-2px)}
-.btn-primary{background:var(--grad);color:#fff;box-shadow:0 10px 30px -10px rgba(124,92,255,.7)}
+.btn-primary{background:var(--grad) border-box;color:#fff;box-shadow:0 10px 30px -10px rgba(124,92,255,.7)}
 .btn-ghost{border-color:var(--line);background:rgba(255,255,255,.04)}
 .btn-ghost:hover{border-color:var(--a2)}
 .btn-wa{background:var(--wa);color:#04210f}
